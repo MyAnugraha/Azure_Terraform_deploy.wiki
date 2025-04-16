@@ -275,4 +275,10 @@ workspaces select
 
 Deploy Multiple VM's of same type
 
-${count.index}
+count = 2
+
+${count.index} - this code will give you output as 0 and 1
+
+Ex: my-vm-${count.index} - >> my-vm-0 and my-vm-1
+
+
