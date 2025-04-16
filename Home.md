@@ -50,11 +50,11 @@ provider "azurerm" {
 
 Resource is an component to build infrastructure objects like, vnets, subnets, vm's etc.
 
-##### resource "azurerm_resource_group" "rg" {
+resource "azurerm_resource_group" "rg" {
 
-##### name     = "****"
+name     = "****"
 
-##### location = "****"
+location = "****"
   
 }
 
