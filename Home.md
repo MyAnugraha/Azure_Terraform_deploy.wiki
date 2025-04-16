@@ -212,7 +212,8 @@ locals {
   
 }
 
-##### 10. Import: What is Terraform Import? How to import existing resources into statefile
+##### 10. Import: 
+What is Terraform Import? How to import existing resources into statefile
 terraform import command will import the existing resource to statefile.
 Here we need to define the existing resource details in Visual studio and then run the terraform import.
 
@@ -223,7 +224,8 @@ With data sources we are using existing resources details to create more resourc
 So clearly we are not adding existing resources to our statefile.
 Whereas, Import is adding the existing resources to our statefile.
 
-##### 11. Terraform Functions: This helps to simplify the code. 
+##### 11. Terraform Functions: 
+This helps to simplify the code. 
 Function is nothing but reusable code. If someone defined a function, we need not to write that code language again.
 We can reuse that function. 
 Ex: If there is calculator is program, division, multiply, addition, substraction are functions.
@@ -241,7 +243,8 @@ File: If you want to copy the files into VM which we deployed, we will use File 
 Local-Exec: 
 Remote-Exec:
 
-##### 14. Workspaces: Used to Manage Multiple Statefiles
+##### 14. Workspaces: 
+Used to Manage Multiple Statefiles
 Commands: workspaces list
 workspaces name 
 workspaces show
