@@ -228,3 +228,4 @@ Function is nothing but reusable code. If someone defined a function, we need no
 We can reuse that function. 
 Ex: If there is calculator is program, division, multiply, addition, substraction are functions.
 Likewise there are built-in functions in terraform.
+
