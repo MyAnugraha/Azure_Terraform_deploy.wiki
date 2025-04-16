@@ -17,9 +17,9 @@ Providers is nothing but, terraform will interact with cloud providers using pro
 Provider is an interaction between terraform application and the respective infra service.
 Simply, It's an interactive component for any cloud service providers.
 
-##### terraform {
+terraform {
 
-  ##### required_providers {
+  required_providers {
   
     azurerm = {
       source  = "hashicorp/azurerm"
