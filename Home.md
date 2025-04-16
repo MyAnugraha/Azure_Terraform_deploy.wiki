@@ -12,6 +12,7 @@
 ##### 9. Service Principals
 
 ##### 1. Providers :
+
 Providers is nothing but, terraform will interact with cloud providers using providers plugin.
 Provider is an interaction between terraform application and the respective infra service.
 Simply, It's an interactive component for any cloud service providers.
@@ -46,6 +47,7 @@ provider "azurerm" {
 
 
 ##### 2. Resources:
+
 Resource is an component to build infrastructure objects like, vnets, subnets, vm's etc.
 
 ##### resource "azurerm_resource_group" "rg" {
@@ -57,6 +59,7 @@ Resource is an component to build infrastructure objects like, vnets, subnets, v
 }
 
 ##### 3. Variables:
+
 Using variables in terraform configurations makes our deployments more dynamic.
 We create variable.tf file to store variables and that can be used in our main.tf configuration file
 
@@ -103,12 +106,14 @@ variable "subnet_cidr_prefix" {
 }
 
 ##### 4. Statefile:
+
 Whenever the deployment is finished, terraform creates statefile automatically to keep the track of current state of the infrastructure.
 Which means statefile will have the records of the infrastructure created using terraform. 
 Whenever you want to deploy/destroy the resources, terraform will compare with current statefile.
 A file with a name of terraform.tfstate will be created automatically in our working directory.
 
 ##### 5. Provisioners:
+
 Similar to configuration management tools. Like sheff, ansible, puppet functionalities will be there in provisioners.
 Once we build the infra if you want to run some configurations, we will use provisioners.
 
@@ -133,6 +138,7 @@ host = "server1"
 }
 
 ##### 6. Backends:
+
 We call it as Terraform Backends or Remote statefile.
 In realtime scenarios, we save the statefile in central location like NFS Share, azure cloud storage, AWS cloud storage.
 We recommend to store the statefiles in shared cloud storages. 
@@ -159,6 +165,7 @@ terraform {
 Accesskey will be available in our container.
 
 ##### 7. Modules:
+
 We can create multiple environments in a very easy way.
 Using Modules component we can pass the key vaules to our main deployment.
 
@@ -182,6 +189,7 @@ If I want to modify/destroy specific environment, you can use target component.
 Ex: terraform destroy --target=module.module_prod
 
 ##### 8. Data Sources:
+
 If you want to deploy a new azure resource using terraform with existing resource available which is not created using actual terraform code.
 Using "data" component we can define a existing resource.
 Ex: if you have resource group in azure which is not created with terraform code, I want to tell terraform that there is existing rg in azure portal.
@@ -213,6 +221,7 @@ locals {
 }
 
 ##### 10. Import: 
+
 What is Terraform Import? How to import existing resources into statefile
 terraform import command will import the existing resource to statefile.
 Here we need to define the existing resource details in Visual studio and then run the terraform import.
@@ -225,6 +234,7 @@ So clearly we are not adding existing resources to our statefile.
 Whereas, Import is adding the existing resources to our statefile.
 
 ##### 11. Terraform Functions: 
+
 This helps to simplify the code. 
 Function is nothing but reusable code. If someone defined a function, we need not to write that code language again.
 We can reuse that function. 
@@ -232,6 +242,7 @@ Ex: If there is calculator is program, division, multiply, addition, substractio
 Likewise there are built-in functions in terraform.
 
 ##### 12. Terraform Provisioners
+
 Once the Azure resources are deployed, provisioners will help us configure them.
 We'll use configuration management tools to configure the Azure resource (Ex: VM)
 Configuration management tool: Ansible
@@ -247,8 +258,11 @@ Remote-Exec:
 
 
 ##### 14. Workspaces: 
+
 Used to Manage Multiple Statefiles
-Commands: workspaces list
+Commands: 
+
+workspaces list
 
 workspaces name 
 
@@ -257,3 +271,8 @@ workspaces show
 workspaces select
 
 
+##### 15. Count:
+
+Deploy Multiple VM's of same type
+
+${count.index}
