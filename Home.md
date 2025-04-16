@@ -229,3 +229,15 @@ We can reuse that function.
 Ex: If there is calculator is program, division, multiply, addition, substraction are functions.
 Likewise there are built-in functions in terraform.
 
+##### 12. Terraform Provisioners
+Once the Azure resources are deployed, provisioners will help us configure them.
+We'll use configuration management tools to configure the Azure resource (Ex: VM)
+Configuration management tool: Ansible
+
+There are 3 types of Provisioners:
+File, Local-Exec & Remote-Exec
+
+File: If you want to copy the files into VM which we deployed, we will use File Provisioner
+Local-Exec: 
+Remote-Exec:
+
