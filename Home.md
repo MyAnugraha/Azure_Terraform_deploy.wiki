@@ -281,4 +281,13 @@ ${count.index} - this code will give you output as 0 and 1
 
 Ex: my-vm-${count.index} - >> my-vm-0 and my-vm-1
 
+##### 16. ForEach:
+
+Deploy Multiple VM's of different types.
+
+map is nothing but dictioneries. defining multiple key value pairs into object we use maps.
+for_each = var.resourcedetails  -->> We are telling terraform to look into variables file and run the loop as for-each.
+Since there are 2 objects it will loops both the objects. 
+each.value. -->> It will call resourcedetails variable values each for region we defined.
+
 
