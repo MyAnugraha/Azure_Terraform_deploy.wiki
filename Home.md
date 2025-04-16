@@ -240,13 +240,20 @@ There are 3 types of Provisioners:
 File, Local-Exec & Remote-Exec
 
 File: If you want to copy the files into VM which we deployed, we will use File Provisioner
+
 Local-Exec: 
+
 Remote-Exec:
+
 
 ##### 14. Workspaces: 
 Used to Manage Multiple Statefiles
 Commands: workspaces list
+
 workspaces name 
+
 workspaces show
+
 workspaces select
+
 
