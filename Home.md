@@ -45,6 +45,7 @@ provider "azurerm" {
 
 }
 
+##### Note: In Azure, we create Service account or service principle to provide secure identity for applications or Automation tools such as Terraform, Azure DevOps to authenticate then create resources in Azure without Using personal user account.
 
 ##### 2. Resources:
 
